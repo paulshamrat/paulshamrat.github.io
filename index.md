@@ -21,7 +21,7 @@ is_home: true
   
   <p>I recently presented a CDKL5 variant reclassification framework named <a href="https://github.com/paulshamrat/cdkl5-variants" target="_blank">cdkl5-variants</a> that links variant impacts of folding and binding energetics to pathogenicity and highlights potential avenues for targeted therapy design.</p>
   
-  <p>My work has been supported by several fellowships, including the Clemson Graduate Education Program Quasi‑Endowment (College of Science fellowship) and the Pearce Center Grad WAC Fellowship. In October 2026, I won first place at the Cooper Library Graduate Data Hackathon (CLGDH). Earlier, I received a GRIESHMA research fellowship at IIT Madras and was joint second runner‑up at the BAUET Tech Fair for a project combining quantum chemistry with docking.
+  <p>My work has been supported by several fellowships, including the Clemson Graduate Education Program Quasi‑Endowment (College of Science fellowship) and the Pearce Center Grad WAC Fellowship. On October 20, 2026, I won first place at the Cooper Library Graduate Data Hackathon (CLGDH). Earlier, I received a GRIESHMA research fellowship at IIT Madras and was joint second runner‑up at the BAUET Tech Fair for a project combining quantum chemistry with docking.
   <a href="javascript:void(0)" onclick="toggleBio()" style="color: var(--link-color); font-style: italic; font-weight: 500; text-decoration: none;">Show less</a></p>
 </div>
 
@@ -60,7 +60,7 @@ function toggleBio() {
 
 ## Awards and Grants
 
-- **Oct 2026**: 1st Place, Cooper Library Graduate Data Hackathon (Clemson University Libraries)
+- **October 20, 2026**: 1st Place, Cooper Library Graduate Data Hackathon (Clemson University Libraries)
 - **2023-2024**: Grad WAC Fellowship (Pearce Center for Professional Commn., Clemson University)
 - **2022-2023**: College of Science Fellowship (Clemson University, USA)
 - **2021-2022**: N.S.T. Fellowship 2021 (Ministry of Science and Technology, Bangladesh.)
