@@ -26,6 +26,19 @@ permalink: /gallery/
 
     <div class="gallery-item">
       <a href="#" class="gallery-link"
+         data-src="{{ "/assets/images/conferences/sirpa2026.webp" | relative_url }}"
+         data-title="SIRPA 2026"
+         data-context="Talk Presentation at Clemson University">
+        <img src="{{ "/assets/images/thumbnails/sirpa2026.webp" | relative_url }}" alt="SIRPA 2026 Presentation" decoding="async" loading="lazy">
+        <div class="gallery-overlay">
+          <div class="overlay-title">SIRPA 2026</div>
+          <div class="overlay-context">Talk Presentation • Clemson University</div>
+        </div>
+      </a>
+    </div>
+
+    <div class="gallery-item">
+      <a href="#" class="gallery-link"
          data-src="{{ "/assets/images/conferences/cuihg_poster.webp" | relative_url }}"
          data-title="CUIHG Summer Symposium 2026"
          data-context="Poster Presentation in Greenwood, SC">
