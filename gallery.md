@@ -13,6 +13,19 @@ permalink: /gallery/
   <div class="gallery-grid">
     <div class="gallery-item">
       <a href="#" class="gallery-link"
+         data-src="{{ "/assets/images/conferences/clgdh2026.webp" | relative_url }}"
+         data-title="Cooper Library Graduate Data Hackathon 2026"
+         data-context="1st Place Winner • Clemson University">
+        <img src="{{ "/assets/images/thumbnails/clgdh2026.webp" | relative_url }}" alt="Cooper Library Graduate Data Hackathon 2026" decoding="async" loading="lazy">
+        <div class="gallery-overlay">
+          <div class="overlay-title">CLGDH 2026 (1st Place)</div>
+          <div class="overlay-context">Cooper Library • Clemson University</div>
+        </div>
+      </a>
+    </div>
+
+    <div class="gallery-item">
+      <a href="#" class="gallery-link"
          data-src="{{ "/assets/images/conferences/cuihg_poster.webp" | relative_url }}"
          data-title="CUIHG Summer Symposium 2026"
          data-context="Poster Presentation in Greenwood, SC">
