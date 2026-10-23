@@ -27,5 +27,11 @@ Thumbs.db
 # Secrets
 .env
 
+# Quartz / Node build artifacts
+node_modules/
+.quartz/
+.quartz-cache/
+public/
+
 # Avoid uploading PDFs in the pdf directory
 assets/pdf/*.pdf

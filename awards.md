@@ -6,6 +6,7 @@ permalink: /awards/
 
 # Awards and Grants
 
+- **Oct 2026**: 1st Place, Cooper Library Graduate Data Hackathon (Clemson University Libraries)
 - **2023-2024**: Grad WAC Fellowship (Pearce Center for Professional Commn., Clemson University)
 - **2022-2023**: College of Science Fellowship (Clemson University, USA)
 - **2021-2022**: N.S.T. Fellowship 2021 (Ministry of Science and Technology, Bangladesh.)
