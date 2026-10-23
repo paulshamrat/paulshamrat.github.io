@@ -2,7 +2,7 @@
 layout: post
 title:  "Building an Autonomous Research Bot with GitHub Actions and Gemini"
 image: assets/images/research_bot_setup.png
-published: true
+published: false
 ---
 
 As part of my ongoing work, I wanted a way to automatically track and summarize the latest research related to a specific protein of interest. To solve this, I built an autonomous pipeline that scrapes new papers, summarizes them, and publishes a weekly digest directly to my personal website. Here's how I set it up.
