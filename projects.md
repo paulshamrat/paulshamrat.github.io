@@ -62,7 +62,30 @@ permalink: /projects/
       </div>
     </div>
 
-    <!-- Card 3: SAMPDI-3Dv2 -->
+    <!-- Card 3: VarMDyn -->
+    <div class="gh-card featured-card" data-repo="paulshamrat/VarMDyn">
+      <div>
+        <div class="gh-card-header">
+          <i class="fa-regular fa-bookmark gh-repo-icon"></i>
+          <h3 class="gh-card-title"><a href="https://github.com/paulshamrat/VarMDyn" target="_blank">VarMDyn</a></h3>
+        </div>
+        <p class="gh-description">Automated workflow for variant clustering, structural modeling, molecular dynamics simulation, and trajectory analysis.</p>
+      </div>
+      <div class="gh-card-footer">
+        <div class="gh-stat-item">
+          <span class="gh-language-dot"></span>
+          <span class="gh-language"></span>
+        </div>
+        <a href="https://github.com/paulshamrat/VarMDyn/stargazers" target="_blank" class="gh-stat-item">
+          <i class="fa-regular fa-star"></i> <span class="gh-stars">...</span>
+        </a>
+        <a href="https://github.com/paulshamrat/VarMDyn/network/members" target="_blank" class="gh-stat-item">
+          <i class="fa-solid fa-code-fork"></i> <span class="gh-forks">...</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Card 4: SAMPDI-3Dv2 -->
     <div class="gh-card featured-card" data-repo="delphi001/sampdi3dv2">
       <div>
         <div class="gh-card-header">
@@ -85,7 +108,7 @@ permalink: /projects/
       </div>
     </div>
 
-    <!-- Card 4: Website -->
+    <!-- Card 5: Website -->
     <div class="gh-card featured-card" data-repo="paulshamrat/paulshamrat.github.io">
       <div>
         <div class="gh-card-header">

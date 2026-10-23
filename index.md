@@ -17,7 +17,7 @@ is_home: true
   
   <p>His doctoral research in the Emil Alexov research group investigates how missense variants alter protein stability and partner binding, curates large variant datasets, and translates structure- and energy-based insights into rational strategies for variant-guided small-molecule discovery. He also works on machine-learning approaches to predict mutation effects on biomolecular interactions.</p>
   
-  <p>He recently presented a CDKL5 variant reclassification framework named <a href="https://github.com/paulshamrat/cdkl5-variants" target="_blank">cdkl5-variants</a> that links variant impacts on folding and binding energetics to pathogenicity and highlights potential avenues for targeted therapy design, and develops automated workflows including VarMDyn to connect variants directly to molecular dynamics simulations.</p>
+  <p>He recently presented a CDKL5 variant reclassification framework named <a href="https://github.com/paulshamrat/cdkl5-variants" target="_blank">cdkl5-variants</a> that links variant impacts on folding and binding energetics to pathogenicity and highlights potential avenues for targeted therapy design, and develops automated workflows including <a href="https://github.com/paulshamrat/VarMDyn" target="_blank">VarMDyn</a> to connect variants directly to molecular dynamics simulations.</p>
   
   <p>He also holds an MS in Medical Biophysics from Clemson University and a BSc in Biochemistry and Molecular Biology from BSMRSTU, Bangladesh. His background spans molecular biology, physical chemistry, and computational modeling, which he combines to study biomolecular systems.</p>
   
