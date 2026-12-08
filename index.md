@@ -21,7 +21,7 @@ is_home: true
   
   <p>He also holds an MS in Medical Biophysics from Clemson University and a BSc in Biochemistry and Molecular Biology from BSMRSTU, Bangladesh. His background spans molecular biology, physical chemistry, and computational modeling, which he combines to study biomolecular systems.</p>
   
-  <p>His work has been supported by several fellowships, including the Clemson Graduate Education Program Quasi‑Endowment (College of Science Fellowship) and the Pearce Center Grad WAC Fellowship. On October 20, 2026, he won first place at the Cooper Library Graduate Data Hackathon (CLGDH). Earlier, he received a GRIESHMA research fellowship at IIT Madras and was joint second runner‑up at the BAUET Tech Fair for research combining quantum chemistry with molecular docking.
+  <p>His work has been supported by several fellowships and grants, including the Clemson Graduate Education Program Quasi‑Endowment (College of Science Fellowship), the Pearce Center Grad WAC Fellowship, and a Clemson Graduate Student Government Graduate Travel Grant. On October 20, 2026, he won first place at the Cooper Library Graduate Data Hackathon (CLGDH). Earlier, he received a GRIESHMA research fellowship at IIT Madras and was joint second runner‑up at the BAUET Tech Fair for research combining quantum chemistry with molecular docking.
   <a href="javascript:void(0)" onclick="toggleBio()" style="color: var(--link-color); font-style: italic; font-weight: 500; text-decoration: none;">Show less</a></p>
 </div>
 
@@ -61,10 +61,10 @@ function toggleBio() {
 
 ## Awards and Grants
 
+- **December 7, 2026**: Graduate Travel Grant (Clemson University Graduate Student Government)
 - **October 20, 2026**: 1st Place, Cooper Library Graduate Data Hackathon (Clemson University Libraries)
 - **2023-2024**: Grad WAC Fellowship (Pearce Center for Professional Commn., Clemson University)
 - **2022-2023**: College of Science Fellowship (Clemson University, USA)
-- **2021-2022**: N.S.T. Fellowship 2021 (Ministry of Science and Technology, Bangladesh.)
 
 <p><a href="{{ "/awards/" | relative_url }}" style="font-weight: 500;">View all awards &rarr;</a></p>
 

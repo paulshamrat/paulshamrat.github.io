@@ -6,6 +6,7 @@ permalink: /awards/
 
 # Awards and Grants
 
+- **December 7, 2026**: Graduate Travel Grant (Clemson University Graduate Student Government)
 - **October 20, 2026**: 1st Place, Cooper Library Graduate Data Hackathon (Clemson University Libraries)
 - **2023-2024**: Grad WAC Fellowship (Pearce Center for Professional Commn., Clemson University)
 - **2022-2023**: College of Science Fellowship (Clemson University, USA)
