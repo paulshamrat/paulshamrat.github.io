@@ -560,6 +560,11 @@ section ol > li::before, .home-page section ol > li::before {
   color: var(--heading-color) !important;
 }
 
+.news-list li strong {
+  color: var(--accent-orange) !important;
+  font-weight: 700 !important;
+}
+
 .news-column .news-list li strong {
   color: var(--accent-orange) !important;
   font-weight: 700 !important;

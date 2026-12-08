@@ -4,7 +4,7 @@
     {% assign news_items = site.data.news | sort: 'date' | reverse %}
     {% for item in news_items limit: 5 %}
     <li>
-      <strong>{{ item.date | date: "%b %d, %Y" }}</strong>: {{ item.text }}
+      <strong>{{ item.date | date: "%b %d, %Y" }}</strong> {{ item.text }}
     </li>
     {% endfor %}
   </ul>

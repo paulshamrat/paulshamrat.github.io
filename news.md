@@ -10,7 +10,7 @@ permalink: /news/
   {% assign news_items = site.data.news | sort: 'date' | reverse %}
   {% for item in news_items %}
   <li style="margin-bottom: 25px; padding-bottom: 20px; border-bottom: 1px solid var(--border-color);">
-    <strong style="display: block; margin-bottom: 5px; color: var(--accent-color);">{{ item.date | date: "%B %d, %Y" }}</strong>
+    <strong style="display: block; margin-bottom: 5px; color: var(--accent-orange);">{{ item.date | date: "%B %d, %Y" }}</strong>
     {{ item.text }}
   </li>
   {% endfor %}
