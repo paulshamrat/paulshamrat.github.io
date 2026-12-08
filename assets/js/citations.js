@@ -16,21 +16,22 @@ document.addEventListener("DOMContentLoaded", function() {
     const doi = row.getAttribute('data-doi');
     const countSpan = row.querySelector('.count-value');
     
+    const initialText = countSpan.textContent.trim();
+
+    // Keep verified Google Scholar manual_citations authoritative; only fetch fallback APIs when unset ("...")
+    if (initialText !== "...") {
+      return;
+    }
+
     if (doi && doi.trim() !== "") {
       const cleanDoi = doi.trim();
       const encodedDoi = encodeURIComponent(cleanDoi);
-      
-      const initialText = countSpan.textContent.trim();
-      const currentCount = parseInt(initialText) || 0;
-      
-      // Fetch and only update if the initial text is "..." or the new count is HIGHER than the current (manual or old) count
+
       const updateValue = (newValue) => {
         const value = parseInt(newValue);
         if (!isNaN(value)) {
-          if (initialText === "..." || value > currentCount) {
-            countSpan.textContent = value;
-            updateTotalCitations();
-          }
+          countSpan.textContent = value;
+          updateTotalCitations();
         }
       };
       

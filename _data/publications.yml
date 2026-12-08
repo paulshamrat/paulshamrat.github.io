@@ -12,6 +12,7 @@ main:
     conference: "International Journal of Molecular Sciences"
     year: "2025"
     doi: "10.3390/ijms26178399"
+    manual_citations: 2
     pdf: "/assets/articles/2025-08-29-CDKL5-VARIANTS.pdf"
     html: "https://www.mdpi.com/1422-0067/26/17/8399"
     supplementary:
@@ -38,7 +39,7 @@ main:
     conference: "Genes"
     year: "2025"
     doi: "10.3390/genes16010101"
-    manual_citations: 8
+    manual_citations: 10
     pdf: "/assets/articles/2024-12-30-SAMPDI-3D-V2_genes.pdf"
     html: "https://www.mdpi.com/2073-4425/16/1/101"
     selected: false
@@ -100,7 +101,7 @@ main:
     conference: "Egyptian Journal of Medical Human Genetics"
     year: "2024"
     doi: "10.1186/s43042-024-00485-7"
-    manual_citations: 131
+    manual_citations: 136
     pdf: "/assets/articles/2024-01-27-bcl2.pdf"
     html: "https://jmhg.springeropen.com/articles/10.1186/s43042-024-00485-7"
     bibtex: |
@@ -156,7 +157,7 @@ main:
     conference: "Heliyon"
     year: "2022"
     doi: "10.1016/j.heliyon.2022.e11232"
-    manual_citations: 61
+    manual_citations: 62
     pdf: "/assets/articles/2022-10-20-GCA.pdf"
     html: "https://pubmed.ncbi.nlm.nih.gov/36340004/"
     selected: true
@@ -197,7 +198,7 @@ main:
     conference: "Current Oncology"
     year: "2021"
     doi: "10.3390/curroncol28060417"
-    manual_citations: 30
+    manual_citations: 31
     pdf: "/assets/articles/2021-11-CCN.pdf"
     html: "https://www.mdpi.com/1718-7729/28/6/417"
     bibtex: |
